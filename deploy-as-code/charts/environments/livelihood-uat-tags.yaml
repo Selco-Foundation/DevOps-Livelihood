@@ -156,7 +156,7 @@ digit-ui:
 
 inbox:
   image:
-    tag: staging-d08729dbff6d9d3629a20bf052c8a13e33785404
+    tag: v1.1.9-9fa2dc8c49e6334ffbcc5d032a9eaf6b451f6b96
     repository: selcohub/inbox-lh
 
 egov-mdms-service:
