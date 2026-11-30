@@ -40,8 +40,8 @@ hostAliases: []
 #  - "foo.local"
 #  - "bar.local"
 
-image: "docker.elastic.co/kibana/kibana"
-imageTag: "8.11.3"
+image: "selcohub/livelihood-custom-kibana"
+imageTag: "main-20261023"
 imagePullPolicy: "IfNotPresent"
 
 # additionals labels
