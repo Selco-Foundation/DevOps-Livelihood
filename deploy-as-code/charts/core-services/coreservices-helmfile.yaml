@@ -74,9 +74,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: egov-persister # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: egov-persister # Replace with your desired namespace
+  installed: true
+  <<: *default
 
 # - name: egov-workflow-v2 # Replace with your desired namespace
 #   installed: true
@@ -90,9 +90,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: livelihood-ui # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: livelihood-ui # Replace with your desired namespace
+  installed: true
+  <<: *default
 
 # - name: digit-ui # Replace with your desired namespace
 #   installed: true
@@ -106,9 +106,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: im-services # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: im-services # Replace with your desired namespace
+  installed: true
+  <<: *default
 
 # - name: im-services-analytics # Replace with your desired namespace
 #   installed: true
@@ -134,9 +134,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: asset-registry # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: asset-registry # Replace with your desired namespace
+  installed: true
+  <<: *default
 
 # - name: project # Replace with your desired namespace
 #   installed: true
@@ -146,17 +146,17 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: ingestion-service # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: ingestion-service # Replace with your desired namespace
+  installed: true
+  <<: *default
 
 - name: pdf-service
   installed: true
   <<: *default
 
-# - name: field-planner
-#   installed: true
-#   <<: *default
+- name: field-planner
+  installed: true
+  <<: *default
 
 - name: field-planner-activity
   installed: true
@@ -165,3 +165,7 @@ releases:
 # - name: rms-service
 #   installed: true
 #   <<: *default
+
+- name: amc-service
+  installed: true
+  <<: *default
