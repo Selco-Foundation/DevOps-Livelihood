@@ -28,12 +28,12 @@ field-planner-activity:
 
 field-planner:
   image:
-    tag: staging-46f1286513f314bd566c4d3ec1eab0252f0631dc
+    tag: v1.2.10-6f53adf5ed000afdec6c0e7d2b59dfc72a3f36a8
     repository: selcohub/field-planner-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-46f1286513f314bd566c4d3ec1eab0252f0631dc
+        tag: v1.2.10-6f53adf5ed000afdec6c0e7d2b59dfc72a3f36a8
         repository: selcohub/field-planner-db-lh
 
 ingestion-service:
