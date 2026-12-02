@@ -19,12 +19,12 @@ asset-registry:
 field-planner-activity:
   image:
     repository: selcohub/field-planner-activity-lh
-    tag: v1.2.10-6f53adf5ed000afdec6c0e7d2b59dfc72a3f36a8
+    tag: staging-36bf44eb47d2520725d8d7f82ef27f65b065defd
   initContainers:
     dbMigration:
       image:
         repository: selcohub/field-planner-activity-db-lh
-        tag: v1.2.10-6f53adf5ed000afdec6c0e7d2b59dfc72a3f36a8
+        tag: staging-36bf44eb47d2520725d8d7f82ef27f65b065defd
 
 field-planner:
   image:
