@@ -170,3 +170,7 @@ releases:
 # - name: amc-service
 #   installed: true # Replace with the version of your chart, if needed
 #   <<: *default
+
+# - name: ivr-services
+#   installed: true
+#   <<: *default

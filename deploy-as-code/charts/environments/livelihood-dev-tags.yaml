@@ -237,3 +237,7 @@ gateway:
 user-otp:
   image:
     tag: v2.9.2-4a60f20
+
+ivr-services:
+  image:
+    tag: ivr-service-ctx-0106474aa35f4260253938016ec149d10e0f6d43
