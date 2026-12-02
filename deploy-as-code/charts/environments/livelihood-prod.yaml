@@ -153,7 +153,7 @@ egov-persister:
     gitSync:
       repo: "git@github.com:Selco-Foundation/Configs-Livelihood"      ##### Change repo url with Your fork Repo url
       branch: "main"
-      rev: 12f08e5182079cc5e00027346cb144336b80082f
+      rev: 6508b8aab336c57726eb34f6ffbb4e9477c0817c
 
 pdf-service:
   initContainers:
