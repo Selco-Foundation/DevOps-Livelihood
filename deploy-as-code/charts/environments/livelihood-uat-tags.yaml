@@ -138,12 +138,12 @@ processor-services:
 im-services:
   image:
     repository: "selcohub/im-services-lh"
-    tag: staging-b9ae7870569e397562a44a4f993844ad00c29527
+    tag: v1.2.11-bfb23d28c7286ae6de0853e622072e488b04fb39
   initContainers:
     dbMigration:
       image:
         repository: "selcohub/im-services-db-lh"
-        tag: staging-b9ae7870569e397562a44a4f993844ad00c29527
+        tag: v1.2.11-bfb23d28c7286ae6de0853e622072e488b04fb39
 
 livelihood-ui:
   image:
