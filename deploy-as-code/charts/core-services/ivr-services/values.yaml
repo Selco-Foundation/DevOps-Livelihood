@@ -1,0 +1,101 @@
+# Common Labels
+labels:
+  app: "ivr-services"
+  group: "core"
+
+# Init Containers Configs
+initContainers:
+  dbMigration:
+    enabled: true
+    schemaTable: "ivr_services_schema"
+    image:
+      repository: "selcohub/ivr-services-db-lh"
+
+# Ingress Configs
+ingress:
+  enabled: true
+  context: "ivr-services"
+
+# Container Configs
+image:
+  repository: "selcohub/ivr-services-lh"
+
+replicas: "1"
+
+healthChecks:
+  enabled: true
+  livenessProbePath: "/ivr-services/health"
+  readinessProbePath: "/ivr-services/health"
+
+persistence:
+  enabled: false
+
+resources: |
+  requests:
+    memory: 64Mi
+  limts:
+    memory: 256Mi
+
+# Additional Container Envs
+env: |
+  - name: PORT
+    value: "8080"
+  - name: CONTEXT_PATH
+    value: "/ivr-services"
+  - name: BASE_URL
+    value: https://{{ .Values.global.domain }}
+  - name: SETU_BASE_URL
+    value: https://{{ .Values.global.domain }}
+  - name: DATABASE_URL
+    valueFrom:
+      secretKeyRef:
+        name: ivr-services
+        key: database-url
+  - name: PLIVO_AUTH_ID
+    valueFrom:
+      secretKeyRef:
+        name: ivr-services
+        key: plivo-auth-id
+  - name: PLIVO_AUTH_TOKEN
+    valueFrom:
+      secretKeyRef:
+        name: ivr-services
+        key: plivo-auth-token
+  - name: PLIVO_NUMBER
+    value: "918065587869"
+  - name: ELEVENLABS_API_KEY
+    valueFrom:
+      secretKeyRef:
+        name: ivr-services
+        key: elevenlabs-api-key
+  - name: ELEVENLABS_VOICE_ID
+    value: "hpp4J3VqNfWAUOO0d1Us"
+  - name: ELEVENLABS_MODEL_ID
+    value: "eleven_multilingual_v2"
+  - name: SETU_TENANT_ID
+    value: "livelihood"
+  - name: SETU_CLIENT_ID
+    value: "egov-user-client"
+  - name: SETU_USERNAME
+    valueFrom:
+      secretKeyRef:
+        name: ivr-services
+        key: setu-username
+  - name: SETU_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        name: ivr-services
+        key: setu-password
+  - name: SARVAM_API_KEY
+    valueFrom:
+      secretKeyRef:
+        name: ivr-services
+        key: sarvam-api-key
+  - name: UNREGISTERED_API_KEY
+    valueFrom:
+      secretKeyRef:
+        name: ivr-services
+        key: unregistered-api-key
+  - name: PLIVO_MEDIA_BASE_URL
+    value: https://aps1.media.plivo.com
+

@@ -128,3 +128,6 @@ secrets:
   rms-api-token:
     name: rms-api-token
     namespace: core
+  ivr-services:
+    name: ivr-services
+    namespace: core

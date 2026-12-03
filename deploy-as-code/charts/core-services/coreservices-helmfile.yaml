@@ -86,9 +86,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: configmaps # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: configmaps # Replace with your desired namespace
+  installed: true
+  <<: *default
 
 # - name: livelihood-ui # Replace with your desired namespace
 #   installed: true
@@ -150,17 +150,17 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: pdf-service
-  installed: true
-  <<: *default
+# - name: pdf-service
+#   installed: true
+#   <<: *default
 
 # - name: field-planner
 #   installed: true
 #   <<: *default
 
-- name: field-planner-activity
-  installed: true
-  <<: *default
+# - name: field-planner-activity
+#   installed: true
+#   <<: *default
 
 # - name: rms-service
 #   installed: true
@@ -169,3 +169,7 @@ releases:
 # - name: amc-service
 #   installed: true
 #   <<: *default
+
+- name: ivr-services
+  installed: true
+  <<: *default
