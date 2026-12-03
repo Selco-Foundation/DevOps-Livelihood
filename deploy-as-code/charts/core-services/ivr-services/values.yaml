@@ -90,5 +90,7 @@ env: |
       secretKeyRef:
         name: ivr-services
         key: unregistered-api-key
+  - name: PLIVO_MEDIA_BASE_URL
+    value: https://aps1.media.plivo.com
   
 
