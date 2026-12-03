@@ -167,6 +167,10 @@ releases:
   #   installed: true
   #   <<: *default
 
-  - name: rms-service
-    installed: true
-    <<: *default
+  # - name: rms-service
+  #   installed: true
+  #   <<: *default
+
+  # - name: ivr-services
+  #   installed: true
+  #   <<: *default

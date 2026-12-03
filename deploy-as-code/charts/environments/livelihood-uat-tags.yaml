@@ -266,3 +266,11 @@ gateway:
 user-otp:
   image:
     tag: v2.9.2-4a60f20
+
+ivr-services:
+  image:
+    tag: staging-2650c77422ce5f80da7c7d22bc709a5c4bdfba67
+  initContainers:
+    dbMigration:
+      image:
+        tag: staging-2650c77422ce5f80da7c7d22bc709a5c4bdfba67
