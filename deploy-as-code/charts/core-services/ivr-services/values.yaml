@@ -29,7 +29,7 @@ env: |
   - name: CONTEXT_PATH
     value: "/ivr-services"
   - name: BASE_URL
-    value: https://{{ .Values.global.domain }}/ivr-services
+    value: https://{{ .Values.global.domain }}
   - name: SETU_BASE_URL
     value: https://{{ .Values.global.domain }}
   - name: DATABASE_URL
