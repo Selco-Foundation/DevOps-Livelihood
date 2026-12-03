@@ -152,7 +152,8 @@ livelihood-ui:
 
 digit-ui:
   image:
-    tag: v3.7.26-dfdf5e0e2013eb8c97531f91308a25dbfe3bd6de
+    tag: v1.3.12-46f0ec3d2675430e485b0877f66a18c46a19d2f4
+    repository: selcohub/micro-ui-lh
 
 inbox:
   image:
