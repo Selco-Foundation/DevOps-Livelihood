@@ -241,3 +241,7 @@ user-otp:
 ivr-services:
   image:
     tag: ivr-service-ctx-0106474aa35f4260253938016ec149d10e0f6d43
+  initContainers:
+    dbMigration:
+      image:
+        tag: dev-ivr-migrations-068a61e03104504d7331642eae73dbe941f09209

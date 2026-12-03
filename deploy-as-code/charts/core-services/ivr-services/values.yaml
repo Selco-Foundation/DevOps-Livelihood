@@ -3,6 +3,14 @@ labels:
   app: "ivr-services"
   group: "core"
 
+# Init Containers Configs
+initContainers:
+  dbMigration:
+    enabled: true
+    schemaTable: "ivr_services_schema"
+    image:
+      repository: "selcohub/ivr-services-db-lh"
+
 # Ingress Configs
 ingress:
   enabled: true
