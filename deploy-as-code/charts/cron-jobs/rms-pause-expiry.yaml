@@ -1,0 +1,21 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: rms-pause-expiry
+  namespace: core
+spec:
+  schedule: 35 11 * * *
+  timeZone: Asia/Kolkata
+  suspend: true
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+          - name: rms-pause-expiry-job
+            image: selcohub/rms_pause_expiry-lh:develop-20261207
+            args:
+            - livelihood
+          restartPolicy: OnFailure
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 1
