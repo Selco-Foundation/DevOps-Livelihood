@@ -39,7 +39,7 @@ field-planner:
 ingestion-service:
   image:
     repository: "selcohub/ingestion-service-lh"
-    tag: v1.3.13-5164d6279f60da9957f8895e8d785a9279e2dcbc
+    tag: staging-1cfd78b1d19cd7f09b7a08872306f9478ac8357b
 
 project:
   image:
