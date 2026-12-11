@@ -1,0 +1,42 @@
+labels:
+  app: "translation-service"
+  group: "core"
+
+ingress:
+  enabled: true
+  zuul: true
+  context: "translation-service"
+
+image:
+  repository: "selcohub/translation-service-lh"
+replicas: "1"
+healthChecks:
+  enabled: true
+  livenessProbePath: "/translation-service/health"
+  readinessProbePath: "/translation-service/health"
+appType: "java-spring"
+tracing-enabled: true
+heap: "-Xmx192m -Xms192m"
+
+persistence:
+  enabled: false
+
+translation-provider-default: "BHASHINI"
+translation-provider-overrides: ""
+
+env: |
+  - name: SERVER_PORT
+    value: "8080"
+  - name: SERVER_SERVLET_CONTEXT_PATH
+    value: /translation-service
+  - name: JAVA_OPTS
+    value: {{ index .Values "heap" | quote }}
+  - name: TRANSLATION_PROVIDER_DEFAULT
+    value: {{ index .Values "translation-provider-default" | quote }}
+  - name: TRANSLATION_PROVIDER_OVERRIDES
+    value: {{ index .Values "translation-provider-overrides" | quote }}
+  - name: BHASHINI_INFERENCE_KEY
+    valueFrom:
+      secretKeyRef:
+        name: translation-service
+        key: bhashini-inference-key

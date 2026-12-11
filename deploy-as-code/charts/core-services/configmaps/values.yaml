@@ -138,3 +138,6 @@ secrets:
 #  loki-aws:
 #    name: loki-aws
 #    namespace: monitoring
+  translation-service:
+    name: translation-service
+    namespace: core

@@ -174,3 +174,7 @@ releases:
 # - name: ivr-services
 #   installed: true
 #   <<: *default
+
+# - name: translation-service
+#   installed: true
+#   <<: *default
