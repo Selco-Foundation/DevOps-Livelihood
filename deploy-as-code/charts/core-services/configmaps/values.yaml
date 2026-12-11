@@ -131,3 +131,6 @@ secrets:
   ivr-services:
     name: ivr-services
     namespace: core
+  translation-service:
+    name: translation-service
+    namespace: core

@@ -274,3 +274,7 @@ ivr-services:
     dbMigration:
       image:
         tag: staging-2650c77422ce5f80da7c7d22bc709a5c4bdfba67
+
+translation-service:
+  image:
+    tag: feature-translation-service-b434c39bd57087ebc4aa340b8375046933dccf61
