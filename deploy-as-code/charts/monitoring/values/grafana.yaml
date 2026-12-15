@@ -618,7 +618,7 @@ datasources:
       type: loki
       access: proxy
       editable: false
-      url: http://loki-stack:3100
+      url: http://loki-gateway
 
 
 ## Configure grafana alerting (can be templated)
