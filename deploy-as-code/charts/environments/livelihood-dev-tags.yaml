@@ -232,7 +232,7 @@ egov-user:
 
 gateway:
   image:
-    tag: gateway-form-data-whilelisting-fix-71aff8f
+    tag: staging-620814707cb1bc4147bfc1f3a237d8b90a3f2730
 
 user-otp:
   image:

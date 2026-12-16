@@ -29,8 +29,7 @@ extraVolumeMounts: |
 
 # Container Configs
 image:
-  repository: "egovio/gateway"
-  tag: gateway-form-data-whilelisting-fix-71aff8f
+  repository: "selcohub/gateway"
 replicas: "1"
 healthChecks:
   enabled: true
