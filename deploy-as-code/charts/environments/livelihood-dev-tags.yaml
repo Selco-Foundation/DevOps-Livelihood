@@ -136,11 +136,11 @@ inbox:
 
 egov-mdms-service:
   image:
-    tag: v2.9.2-4a60f20
+    tag: develop-8547ee445504845702b3a5e0a644c7fae4ad73e6
   initContainers:
     dbMigration:
       image:
-        tag: v2.9.2-4a60f20
+        tag: develop-8547ee445504845702b3a5e0a644c7fae4ad73e6
 
 egov-notification-sms:
   image:
