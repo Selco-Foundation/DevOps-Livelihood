@@ -43,12 +43,12 @@ ingestion-service:
 
 project:
   image:
-    tag: staging-eaac0d31b5ef2d421c9d0fb94adb1f63b2c62fe9
+    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
     repository: selcohub/project-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-eaac0d31b5ef2d421c9d0fb94adb1f63b2c62fe9
+        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
         repository: selcohub/project-db-lh
 
 vendor-registry:
