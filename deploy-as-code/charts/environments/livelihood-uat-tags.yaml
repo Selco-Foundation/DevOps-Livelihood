@@ -121,11 +121,13 @@ egov-filestore:
 
 egov-workflow-v2:
   image:
-    tag: staging-d0c9ccd8b8fb5b416867bae62f3f7720924d9dd1
+    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+    repository: selcohub/egov-workflow-v2-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-d0c9ccd8b8fb5b416867bae62f3f7720924d9dd1
+        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+        repository: selcohub/egov-workflow-v2-db-lh
 
 im-services-analytics:
   image:
