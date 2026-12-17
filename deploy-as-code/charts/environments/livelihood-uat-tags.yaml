@@ -203,7 +203,8 @@ egov-enc-service:
 
 egov-idgen:
   image:
-    tag: v2.2.1-9dd1451c12150aca6d1bcf06565c2d6a7bb32a04
+    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+    repository: selcohub/egov-idgen-lh
 
 egov-indexer:
   image:
