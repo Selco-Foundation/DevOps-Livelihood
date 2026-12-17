@@ -8,12 +8,12 @@ amc-service:
 
 asset-registry:
   image:
-    tag: staging-7fb4f69616cda2c865daa2440e66fddf14bb6d68
+    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
     repository: selcohub/asset-registry-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-7fb4f69616cda2c865daa2440e66fddf14bb6d68
+        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
         repository: selcohub/asset-registry-db-lh
 
 field-planner-activity:
