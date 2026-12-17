@@ -185,13 +185,13 @@ audit-service:
 
 egov-accesscontrol:
   image:
-    tag: staging-ef8ecf2c74e47e71164bc9633d1760e1fed2888c
+    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
     repository: selcohub/egov-accesscontrol-lh
   initContainers:
     dbMigration:
       image:
         repository: selcohub/egov-accesscontrol-db-lh
-        tag: staging-ef8ecf2c74e47e71164bc9633d1760e1fed2888c
+        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
 
 egov-enc-service:
   image:
