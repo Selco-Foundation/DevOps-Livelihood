@@ -1,10 +1,10 @@
 amc-service:
   image:
-    tag: v3.6.26-8bf11f800d198d8e3f10e39d49598ef2577f682f
+    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
   initContainers:
     dbMigration:
       image:
-        tag: v3.6.26-8bf11f800d198d8e3f10e39d49598ef2577f682f
+        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
 
 asset-registry:
   image:
