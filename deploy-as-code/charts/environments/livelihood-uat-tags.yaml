@@ -75,12 +75,12 @@ workbench-ui:
 
 rms-service:
   image:
-    tag: staging-e9bbabb0b7a859e055c33c12fde05815cb82ed5e
+    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
     repository: selcohub/rms-service-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-e9bbabb0b7a859e055c33c12fde05815cb82ed5e
+        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
         repository: selcohub/rms-service-db-lh
 
 boundary-service:
