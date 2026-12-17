@@ -239,11 +239,13 @@ egov-otp:
 
 egov-url-shortening:
   image:
-    tag: staging-bc62b54d4c657f2bb382238be4b642b8d7930755
+    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+    repository: selcohub/egov-url-shortener-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-bc62b54d4c657f2bb382238be4b642b8d7930755
+        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+        repository: selcohub/egov-url-shortener-db-lh
 
 egov-persister:
   image:
