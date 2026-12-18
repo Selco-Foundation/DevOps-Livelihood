@@ -146,9 +146,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: ingestion-service # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: ingestion-service
+  installed: true
+  <<: *default
 
 # - name: pdf-service
 #   installed: true
@@ -170,6 +170,6 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: ivr-services
-  installed: true
-  <<: *default
+# - name: ivr-services
+#   installed: true
+#   <<: *default
