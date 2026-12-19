@@ -158,9 +158,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: field-planner-activity
-  installed: true
-  <<: *default
+# - name: field-planner-activity
+#   installed: true
+#   <<: *default
 
 # - name: rms-service
 #   installed: true

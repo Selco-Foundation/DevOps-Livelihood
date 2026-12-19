@@ -160,7 +160,7 @@ pdf-service:
     gitSync:
       repo: "git@github.com:Selco-Foundation/Configs-Livelihood"
       branch: "main"
-      rev: b873b00833ef4f6b4b220c0c1a3634efd764a882
+      rev: 4bd0860559a657c2c8762e7fea454c9b0a36c79f
 
 audit-service:
   heap: "-Xmx64m -Xms64m"
