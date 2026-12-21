@@ -103,11 +103,13 @@ facility-service:
 
 egov-hrms:
   image:
-    tag: v3.6.24-1e609f3077d20ec6cc98ef672923329c68de19a4
+    tag: v1.5.15-178df023661fc62d48f6f605a8991c7758b2d4c7
+    repository: selcohub/hrms-lh
   initContainers:
     dbMigration:
       image:
-        tag: v3.6.24-1e609f3077d20ec6cc98ef672923329c68de19a4
+        tag: v1.5.15-178df023661fc62d48f6f605a8991c7758b2d4c7
+        repository: selcohub/hrms-db-lh
 
 egov-filestore:
   image:
