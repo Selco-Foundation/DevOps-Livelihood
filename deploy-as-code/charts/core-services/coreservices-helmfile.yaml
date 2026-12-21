@@ -30,9 +30,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: egov-idgen
-  installed: true
-  <<: *default
+# - name: egov-idgen
+#   installed: true
+#   <<: *default
 
 # - name: egov-localization # Replace with your desired namespace
 #   installed: true
@@ -42,13 +42,13 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: egov-mdms-service
-#   installed: true
-#   <<: *default
-
-- name: egov-hrms
+- name: egov-mdms-service
   installed: true
   <<: *default
+
+# - name: egov-hrms
+#   installed: true
+#   <<: *default
 
 # - name: egov-indexer # Replace with your desired namespace
 #   installed: true
@@ -106,9 +106,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: im-services
-  installed: true
-  <<: *default
+# - name: im-services
+#   installed: true
+#   <<: *default
 
 # - name: im-services-analytics # Replace with your desired namespace
 #   installed: true
@@ -122,9 +122,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: vendor-registry
-  installed: true
-  <<: *default
+# - name: vendor-registry
+#   installed: true
+#   <<: *default
 
 # - name: processor-services # Replace with your desired namespace
 #   installed: true
@@ -134,13 +134,13 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: asset-registry
-  installed: true
-  <<: *default
+# - name: asset-registry
+#   installed: true
+#   <<: *default
 
-- name: project
-  installed: true
-  <<: *default
+# - name: project
+#   installed: true
+#   <<: *default
 
 # - name: installation-qc # Replace with your desired namespace
 #   installed: true
@@ -154,22 +154,22 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: field-planner
-  installed: true
-  <<: *default
+# - name: field-planner
+#   installed: true
+#   <<: *default
 
-- name: field-planner-activity
-  installed: true
-  <<: *default
+# - name: field-planner-activity
+#   installed: true
+#   <<: *default
 
-- name: rms-service
-  installed: true
-  <<: *default
+# - name: rms-service
+#   installed: true
+#   <<: *default
 
-- name: amc-service
-  installed: true
-  <<: *default
+# - name: amc-service
+#   installed: true
+#   <<: *default
 
-- name: ivr-services
-  installed: true
-  <<: *default
+# - name: ivr-services
+#   installed: true
+#   <<: *default
