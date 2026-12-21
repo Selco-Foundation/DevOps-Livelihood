@@ -147,6 +147,7 @@ jobs:
            --set boundary-service.image.tag=${{ env.boundary-service }} \
            --set boundary-service.initContainers.dbMigration.image.tag=${{ env.boundary-service }} \
            --set egov-idgen.image.tag=${{ env.egov-idgen }} \
+           --set egov-idgen.initContainers.dbMigration.image.tag=${{ env.egov-idgen }} \
            --set ivr-services.image.tag=${{ env.ivr-services }} \
            --set ivr-services.initContainers.dbMigration.image.tag=${{ env.ivr-services }} \
         working-directory: deploy-as-code
