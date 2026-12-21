@@ -53,12 +53,12 @@ project:
 
 vendor-registry:
   image:
-    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+    tag: staging-2254dde1307faececb78faa877a9d186695d5549
     repository: selcohub/vendor-registry-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+        tag: staging-2254dde1307faececb78faa877a9d186695d5549
         repository: selcohub/vendor-registry-db-lh
 
 installation-qc:
