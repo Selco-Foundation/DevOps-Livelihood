@@ -71,7 +71,8 @@ pdf-service:
 
 workbench-ui:
   image:
-    tag: v3.3.7-73d0cc3be378c4495e6f7d7162b2c5d8c1951487
+    tag: staging-798649e8c70689bc8093d845fe175086193c935b
+    repository: selcohub/workbench-ui-lh
 
 rms-service:
   image:
