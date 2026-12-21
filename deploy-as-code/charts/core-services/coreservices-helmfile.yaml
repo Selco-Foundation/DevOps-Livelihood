@@ -18,13 +18,13 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: audit-service # Replace with your desired namespace
-#   installed: true # Replace with the version of your chart, if needed
-#   <<: *default
+- name: audit-service
+  installed: true
+  <<: *default
 
-# - name: egov-enc-service # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: egov-enc-service
+  installed: true
+  <<: *default
 
 # - name: egov-filestore
 #   installed: true
@@ -34,33 +34,33 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: egov-localization # Replace with your desired namespace
-#   installed: true
-#   <<: *default
-
-# - name: egov-location # Replace with your desired namespace
-#   installed: true
-#   <<: *default
-
-- name: egov-mdms-service
+- name: egov-localization
   installed: true
   <<: *default
+
+- name: egov-location
+  installed: true
+  <<: *default
+
+# - name: egov-mdms-service
+#   installed: true
+#   <<: *default
 
 # - name: egov-hrms
 #   installed: true
 #   <<: *default
 
-# - name: egov-indexer # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: egov-indexer
+  installed: true
+  <<: *default
 
 # - name: egov-notification-sms
 #   installed: true
 #   <<: *default
 
-# - name: egov-notification-mail # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: egov-notification-mail
+  installed: true
+  <<: *default
 
 # - name: egov-url-shortening
 #   installed: true
@@ -70,21 +70,21 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: egov-otp # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: egov-otp
+  installed: true
+  <<: *default
 
-# - name: egov-persister # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: egov-persister
+  installed: true
+  <<: *default
 
 # - name: egov-workflow-v2
 #   installed: true
 #   <<: *default
 
-# - name: user-otp # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: user-otp
+  installed: true
+  <<: *default
 
 # - name: configmaps # Replace with your desired namespace
 #   installed: true
