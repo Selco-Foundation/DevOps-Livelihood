@@ -14,9 +14,9 @@ templates:
       - ../environments/{{ requiredEnv "HELMFILE_ENV" }}.yaml
 
 releases:
-- name: egov-accesscontrol
-  installed: true
-  <<: *default
+# - name: egov-accesscontrol
+#   installed: true
+#   <<: *default
 
 # - name: audit-service # Replace with your desired namespace
 #   installed: true # Replace with the version of your chart, if needed
@@ -26,9 +26,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: egov-filestore
-  installed: true
-  <<: *default
+# - name: egov-filestore
+#   installed: true
+#   <<: *default
 
 - name: egov-idgen
   installed: true
@@ -42,33 +42,33 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: egov-mdms-service
-  installed: true
-  <<: *default
-
-# - name: egov-hrms # Replace with your desired namespace
+# - name: egov-mdms-service
 #   installed: true
 #   <<: *default
+
+- name: egov-hrms
+  installed: true
+  <<: *default
 
 # - name: egov-indexer # Replace with your desired namespace
 #   installed: true
 #   <<: *default
 
-- name: egov-notification-sms
-  installed: true
-  <<: *default
+# - name: egov-notification-sms
+#   installed: true
+#   <<: *default
 
 # - name: egov-notification-mail # Replace with your desired namespace
 #   installed: true
 #   <<: *default
 
-- name: egov-url-shortening
-  installed: true
-  <<: *default
+# - name: egov-url-shortening
+#   installed: true
+#   <<: *default
 
-- name: egov-user
-  installed: true
-  <<: *default
+# - name: egov-user
+#   installed: true
+#   <<: *default
 
 # - name: egov-otp # Replace with your desired namespace
 #   installed: true
@@ -78,9 +78,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: egov-workflow-v2
-  installed: true
-  <<: *default
+# - name: egov-workflow-v2
+#   installed: true
+#   <<: *default
 
 # - name: user-otp # Replace with your desired namespace
 #   installed: true
@@ -106,9 +106,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: im-services # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: im-services
+  installed: true
+  <<: *default
 
 # - name: im-services-analytics # Replace with your desired namespace
 #   installed: true
@@ -118,29 +118,29 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: boundary-service # Replace with your desired namespace
-  installed: true
-  <<: *default
-
-# - name: vendor-registry # Replace with your desired namespace
+# - name: boundary-service # Replace with your desired namespace
 #   installed: true
 #   <<: *default
+
+- name: vendor-registry
+  installed: true
+  <<: *default
 
 # - name: processor-services # Replace with your desired namespace
 #   installed: true
 #   <<: *default
 
-- name: facility-service
+# - name: facility-service
+#   installed: true
+#   <<: *default
+
+- name: asset-registry
   installed: true
   <<: *default
 
-# - name: asset-registry # Replace with your desired namespace
-#   installed: true
-#   <<: *default
-
-# - name: project # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: project
+  installed: true
+  <<: *default
 
 # - name: installation-qc # Replace with your desired namespace
 #   installed: true
@@ -154,22 +154,22 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: field-planner
-#   installed: true
-#   <<: *default
+- name: field-planner
+  installed: true
+  <<: *default
 
-# - name: field-planner-activity
-#   installed: true
-#   <<: *default
+- name: field-planner-activity
+  installed: true
+  <<: *default
 
-# - name: rms-service
-#   installed: true
-#   <<: *default
+- name: rms-service
+  installed: true
+  <<: *default
 
-# - name: amc-service
-#   installed: true
-#   <<: *default
+- name: amc-service
+  installed: true
+  <<: *default
 
-# - name: ivr-services
-#   installed: true
-#   <<: *default
+- name: ivr-services
+  installed: true
+  <<: *default
