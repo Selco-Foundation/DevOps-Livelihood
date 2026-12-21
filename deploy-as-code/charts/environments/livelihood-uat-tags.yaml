@@ -93,12 +93,12 @@ boundary-service:
 
 facility-service:
   image:
-    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+    tag: staging-18e605c484c871c9da52a5e567c2ae9b49486284
     repository: selcohub/facility-registry-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+        tag: staging-18e605c484c871c9da52a5e567c2ae9b49486284
         repository: selcohub/facility-registry-db-lh
 
 egov-hrms:
