@@ -83,12 +83,12 @@ rms-service:
 
 boundary-service:
   image:
-    tag: staging-75d1409aa713ef7dc6cc1adf0eed2c6bc5dd28d8
+    tag: v1.5.15-178df023661fc62d48f6f605a8991c7758b2d4c7
     repository: selcohub/egov-boundary-service-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-75d1409aa713ef7dc6cc1adf0eed2c6bc5dd28d8
+        tag: v1.5.15-178df023661fc62d48f6f605a8991c7758b2d4c7
         repository: selcohub/egov-boundary-service-db-lh
 
 facility-service:
