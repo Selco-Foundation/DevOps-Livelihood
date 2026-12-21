@@ -109,18 +109,6 @@ memory_requests: "2Gi"
 memory_limits: "4Gi"
 minReplicas: 2
 
-lifecycle:
-  postStart:
-    exec:
-      command:
-        - sh
-        - -c
-        - |
-          set -e
-          apk add --no-cache ffmpeg cpulimit
-          ln -s /usr/bin/ffprobe /usr/local/bin/ffprobe   ##Symbolic link at different directory
-          ln -s /usr/bin/ffmpeg /usr/local/bin/ffmpeg
-
 # Additional Container Envs
 env: |
   - name: EGOV_ASSET_HOST
