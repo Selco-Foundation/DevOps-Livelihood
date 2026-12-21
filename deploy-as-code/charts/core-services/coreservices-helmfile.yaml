@@ -86,9 +86,9 @@ releases:
   installed: true
   <<: *default
 
-# - name: configmaps # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: configmaps
+  installed: true
+  <<: *default
 
 # - name: livelihood-ui # Replace with your desired namespace
 #   installed: true
