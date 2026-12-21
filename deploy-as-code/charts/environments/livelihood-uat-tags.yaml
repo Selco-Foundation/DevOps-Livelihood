@@ -111,12 +111,12 @@ egov-hrms:
 
 egov-filestore:
   image:
-    tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+    tag: v1.5.15-178df023661fc62d48f6f605a8991c7758b2d4c7
     repository: selcohub/egov-filestore-lh
   initContainers:
     dbMigration:
       image:
-        tag: staging-b8a491d7a702037d35a7394e9663ede331253937
+        tag: v1.5.15-178df023661fc62d48f6f605a8991c7758b2d4c7
         repository: selcohub/egov-filestore-db-lh
 
 egov-workflow-v2:
