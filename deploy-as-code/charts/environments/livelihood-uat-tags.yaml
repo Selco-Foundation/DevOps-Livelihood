@@ -129,7 +129,8 @@ egov-workflow-v2:
 
 im-services-analytics:
   image:
-    tag: staging-e75273a54d61c2f1d765815982bb913c3dd83f57
+    tag: v1.5.15-178df023661fc62d48f6f605a8991c7758b2d4c7
+    repository: selcohub/im-services-analytics-lh
 
 processor-services:
   image:
