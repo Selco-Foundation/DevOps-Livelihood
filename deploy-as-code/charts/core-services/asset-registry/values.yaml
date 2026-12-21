@@ -15,13 +15,13 @@ initContainers:
     enabled: true
     schemaTable: "asset_registry_schema"
     image:
-      repository: "selcohub/asset-registry-db"
+      repository: "selcohub/asset-registry-db-lh"
       tag: core-2.9-lts-mvn-check-c33cfe45ab-9
 
 
 # Container Configs
 image:
-  repository: "selcohub/asset-registry"
+  repository: "selcohub/asset-registry-lh"
   tag: develop-9e49c3921b4b5a3b11dab4bb3b932d947971ef0a
 replicas: "1"
 healthChecks:

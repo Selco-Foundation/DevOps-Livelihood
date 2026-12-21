@@ -15,11 +15,11 @@ initContainers:
     enabled: true
     schemaTable: "egov-url-shortening_schema"
     image:
-      repository: selcohub/egov-url-shortener-db
+      repository: selcohub/egov-url-shortener-db-lh
 
 # Container Configs
 image:
-  repository: selcohub/egov-url-shortener
+  repository: selcohub/egov-url-shortener-lh
 replicas: "1"
 healthChecks:
   enabled: true

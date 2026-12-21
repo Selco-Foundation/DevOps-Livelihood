@@ -15,12 +15,12 @@ initContainers:
     enabled: true
     schemaTable: "egov_idgen_schema"
     image:
-      repository: "egovio/egov-idgen-db"
+      repository: "selcohub/egov-idgen-db-lh"
       tag: core-2.9-lts-mvn-check-c33cfe45ab-7
 
 # Container Configs
 image:
-  repository: "selcohub/egov-idgen"
+  repository: "selcohub/egov-idgen-lh"
   tag: main-03072024-1
 replicas: "1"
 healthChecks:

@@ -17,12 +17,12 @@ initContainers:
     enabled: true
     schemaTable: "field_planner_schema"
     image:
-      repository: "selcohub/field-planner-db"
+      repository: "selcohub/field-planner-db-lh"
       tag: "develop-61a468f4efec1a34aa45976ce546b33f209b21ff"
 
 # Container Configs
 image:
-  repository: "selcohub/field-planner"
+  repository: "selcohub/field-planner-lh"
   tag: "develop-61a468f4efec1a34aa45976ce546b33f209b21ff"
 replicas: "1"
 healthChecks:
