@@ -86,13 +86,13 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: configmaps
-  installed: true
-  <<: *default
-
-# - name: livelihood-ui # Replace with your desired namespace
+# - name: configmaps
 #   installed: true
 #   <<: *default
+
+- name: livelihood-ui
+  installed: true
+  <<: *default
 
 # - name: digit-ui # Replace with your desired namespace
 #   installed: true
