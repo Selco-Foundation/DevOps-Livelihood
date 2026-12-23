@@ -125,4 +125,8 @@ env: |
     value: "true"
   - name: JAVA_OPTS
     value: {{ index .Values "heap" | quote }}
-  
+  - name: EGOV_ENC_HOST
+    valueFrom:
+      configMapKeyRef:
+        key: egov-enc-service
+        name: egov-service-host
