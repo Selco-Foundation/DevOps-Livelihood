@@ -14,51 +14,51 @@ templates:
       - ../environments/{{ requiredEnv "HELMFILE_ENV" }}.yaml
 
 releases:
-# - name: egov-accesscontrol # Replace with your desired namespace
-#   installed: true # Replace with the version of your chart, if needed
-#   <<: *default
-
-# - name: audit-service # Replace with your desired namespace
-#   installed: true # Replace with the version of your chart, if needed
-#   <<: *default
-
-# - name: egov-enc-service # Replace with your desired namespace
+# - name: egov-accesscontrol
 #   installed: true
 #   <<: *default
 
-# - name: egov-filestore # Replace with your desired namespace
+# - name: audit-service
 #   installed: true
 #   <<: *default
 
-# - name: egov-idgen # Replace with your desired namespace
+# - name: egov-enc-service
 #   installed: true
 #   <<: *default
 
-# - name: egov-localization # Replace with your desired namespace
+# - name: egov-filestore
 #   installed: true
 #   <<: *default
 
-# - name: egov-location # Replace with your desired namespace
+# - name: egov-idgen
 #   installed: true
 #   <<: *default
 
-# - name: egov-mdms-service # Replace with your desired namespace
+# - name: egov-localization
 #   installed: true
 #   <<: *default
 
-# - name: egov-hrms # Replace with your desired namespace
+# - name: egov-location
 #   installed: true
 #   <<: *default
 
-# - name: egov-indexer # Replace with your desired namespace
+# - name: egov-mdms-service
 #   installed: true
 #   <<: *default
 
-# - name: egov-notification-sms # Replace with your desired namespace
+# - name: egov-hrms
 #   installed: true
 #   <<: *default
 
-# - name: egov-notification-mail # Replace with your desired namespace
+# - name: egov-indexer
+#   installed: true
+#   <<: *default
+
+# - name: egov-notification-sms
+#   installed: true
+#   <<: *default
+
+# - name: egov-notification-mail
 #   installed: true
 #   <<: *default
 
@@ -66,29 +66,29 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: egov-user # Replace with your desired namespace
+# - name: egov-user
 #   installed: true
 #   <<: *default
 
-# - name: egov-otp # Replace with your desired namespace
+# - name: egov-otp
 #   installed: true
 #   <<: *default
 
-# - name: egov-persister # Replace with your desired namespace
+# - name: egov-persister
 #   installed: true
 #   <<: *default
 
-# - name: egov-workflow-v2 # Replace with your desired namespace
+# - name: egov-workflow-v2
 #   installed: true
 #   <<: *default
 
-# - name: user-otp # Replace with your desired namespace
+# - name: user-otp
 #   installed: true
 #   <<: *default
 
-# - name: configmaps # Replace with your desired namespace
-#   installed: true
-#   <<: *default
+- name: configmaps
+  installed: true
+  <<: *default
 
 # - name: livelihood-ui # Replace with your desired namespace
 #   installed: true
@@ -106,7 +106,7 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: im-services # Replace with your desired namespace
+# - name: im-services
 #   installed: true
 #   <<: *default
 
@@ -122,7 +122,7 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: vendor-registry # Replace with your desired namespace
+# - name: vendor-registry
 #   installed: true
 #   <<: *default
 
@@ -130,15 +130,15 @@ releases:
 #   installed: true
 #   <<: *default
 
-# - name: facility-service  # Replace with your desired namespace
+# - name: facility-service
 #   installed: true
 #   <<: *default
 
-# - name: asset-registry # Replace with your desired namespace
+# - name: asset-registry
 #   installed: true
 #   <<: *default
 
-# - name: project # Replace with your desired namespace
+# - name: project
 #   installed: true
 #   <<: *default
 
@@ -150,9 +150,9 @@ releases:
 #   installed: true
 #   <<: *default
 
-- name: pdf-service
-  installed: true
-  <<: *default
+# - name: pdf-service
+#   installed: true
+#   <<: *default
 
 # - name: field-planner
 #   installed: true

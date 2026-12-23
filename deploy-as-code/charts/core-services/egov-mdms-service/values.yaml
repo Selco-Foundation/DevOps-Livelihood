@@ -14,12 +14,12 @@ initContainers:
     enabled: true
     schemaTable: "mdms_v2_schema"
     image:
-      repository: "egovio/mdms-v2-db"
+      repository: "selcohub/egov-mdms-service-v2-db-lh"
       tag: v2.9.2-4a60f20
 
 # Container Configs
 image:
-  repository: "egovio/mdms-v2"
+  repository: "selcohub/egov-mdms-service-v2-lh"
   tag: v2.9.2-4a60f20
 replicas: "1"
 healthChecks:
@@ -28,7 +28,7 @@ healthChecks:
   readinessProbePath: "/egov-mdms-service/health"
 appType: "java-spring"
 tracing-enabled: true
-otel: "true"
+otel: "false"
 heap: "-Xmx512m -Xms512m"
 java-args: "-Dspring.profiles.active=monitoring"
 egov-mdms-schema-definition-save-topic: "save-mdms-schema-definition"

@@ -21,6 +21,7 @@ image:
   repository: "selcohub/ivr-services-lh"
 
 replicas: "1"
+minReplicas: 1
 
 healthChecks:
   enabled: true

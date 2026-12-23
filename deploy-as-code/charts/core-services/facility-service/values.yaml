@@ -9,7 +9,7 @@ initContainers:
     enabled: true
     schemaTable: "facility_registry_schema"
     image:
-      repository: "selcohub/facility-registry-db"
+      repository: "selcohub/facility-registry-db-lh"
       tag: develop-c2d550845143a72be8dfa120527a5678979c19c5
 
 # Ingress Configs
@@ -20,7 +20,7 @@ ingress:
 
 # Container Configs
 image:
-  repository: "selcohub/facility-registry"
+  repository: "selcohub/facility-registry-lh"
   tag: develop-c2d550845143a72be8dfa120527a5678979c19c5
 replicas: "1"
 healthChecks:

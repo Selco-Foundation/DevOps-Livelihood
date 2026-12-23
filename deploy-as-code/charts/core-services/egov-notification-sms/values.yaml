@@ -8,7 +8,7 @@ initContainers: {}
 
 # Container Configs
 image:
-  repository: "selcohub/egov-notification-sms"
+  repository: "selcohub/egov-notification-sms-lh"
   tag: master-03072024-1
 replicas: "1"
 appType: "java-spring"
