@@ -1,0 +1,18 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: rms-mapping-validate
+  namespace: core
+spec:
+  schedule: "0 3 * * 0"
+  timeZone: Asia/Kolkata
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+          - name: rms-mapping-validate
+            image: selcohub/rms-mapping-validate-lh:staging-20261231
+            args:
+              - livelihood
+          restartPolicy: OnFailure
