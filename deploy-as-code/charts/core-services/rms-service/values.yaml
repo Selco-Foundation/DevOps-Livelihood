@@ -94,3 +94,8 @@ env: |
       secretKeyRef:
         name: rms-api-token
         key: token
+  - name: EGOV_HRMS_HOST
+    valueFrom:
+      configMapKeyRef:
+        key: egov-hrms
+        name: egov-service-host
