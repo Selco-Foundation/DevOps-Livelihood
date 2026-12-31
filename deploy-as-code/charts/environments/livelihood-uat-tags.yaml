@@ -148,7 +148,7 @@ im-services:
 livelihood-ui:
   image:
     repository: selcohub/livelihood-ui-lh
-    tag: staging-ecf1ca77045b76edf2600d895e7f0843b8fa201b
+    tag: v1.5.19-58c82a96db38d858d1ff12aa0b5713ad69908243
 
 digit-ui:
   image:
